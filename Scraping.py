@@ -151,9 +151,6 @@ with open(
         num_steps,
     ])
 
-    if i % 50 == 0:
-      print(f"تم استخراج {i} من {num_of_recipes} وصفة...")
-
     time.sleep(0.1)
 
-print("خلصنا يا باشا، الملف raw_recipes.csv جاهز!")
+print("DONE!")
