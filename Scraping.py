@@ -29,7 +29,6 @@ for page_num in range(1, 131):
   time.sleep(0.1)
 
 num_of_recipes = len(recipe_links)
-print(f"تم تجميع {num_of_recipes} لينك وصفة بنجاح.")
 
 with open(
     "raw_recipes.csv", "w", newline="", encoding="utf-8-sig"
@@ -88,7 +87,7 @@ with open(
           elif txt in ["Easy", "Medium", "Hard", "More effort"]:
             difficulty = txt
 
-    # 3. النيوتريشن
+    # 3. النيوتريشن اليمنتس
     kcal = fat = saturates = carbs = sugars = fibre = protein = salt = None
     nutr_ul = DOM_Tree2.find("ul", class_="nutrition-list")
     if nutr_ul:
