@@ -1,0 +1,7 @@
+.idea/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Personal study files (not part of the deliverable)
+my_*
